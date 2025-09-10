@@ -21,13 +21,13 @@ A Python script that extracts detailed design information from Figma files and g
    **Figma File ID**:
    - Open your Figma file in the browser
    - Copy the file ID from the URL: `https://www.figma.com/file/FILE_ID/...`
-   - Example: `g1mBo2r9Abs8lm7a8YQ4eH`
+   - Example: `bobtianqiweifigma2prompt123456789`
 
    **Figma API Token**:
    - Go to Figma → Account Settings → Personal Access Tokens
    - Click "Create new token"
    - Give it a name and copy the generated token
-   - Example: `figd_2ywN169hN43DKzE-OiHPM77Q1ernhkZI7MV0xhjl`
+   - Example: `figd_bobtianqiweifigma2prompt_abcdef1234567890`
 
 3. **Create environment file**:
    ```bash
